@@ -2,8 +2,8 @@
 Contributors: jahidcse
 Tags: lazy load, images lazy load, background image lazy load, elementor background image lazy load, elementor background, html class, h1 replace, a tag replace, insert code, div replace, id replace, tag replace, seo, wp developers
 Requires at least: 4.7
-Tested up to: 6.4
-Stable tag: 1.0.5
+Tested up to: 6.5
+Stable tag: 1.0.6
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -26,6 +26,7 @@ Lazy load images and background images plugin has built in automatic support for
 
 1. Install Lazy load images and background images by uploading the `background-and-image-lazy-load` directory to the `/wp-content/plugins/` directory.
 2. Activate Lazy load images and background images through the `Plugins` menu in WordPress.
+3. You can change this option any time you want by going to the `LazyLoad Settings` Admin Menu.
 
 
 == Notes ==
@@ -47,6 +48,12 @@ Yes.
 1. LazyLoad Settings
 
 == Changelog ==
+
+= 1.0.6 =
+
+* Added: Compatibility with WordPress 6.5
+* Removed: Auto Redirect to the Setting Page
+* Fixed: PHP deprecated issue
 
 = 1.0.5 =
 

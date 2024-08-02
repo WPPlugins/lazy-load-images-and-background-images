@@ -3,9 +3,9 @@
  * Plugin Name: Lazy load images and background images 
  * Plugin URI: https://wordpress.org/plugins/lazy-load-images-and-background-images/
  * Description:  All kinds of images and background lazy loading solutions. Make your web pages fast on all devices.
- * Version: 1.0.5
+ * Version: 1.0.6
  * Requires at least: 4.7
- * Tested up to: 6.4
+ * Tested up to: 6.5
  * Requires PHP: 5.3
  * Text Domain: bgimglazy
  * Author: jahidcse
@@ -32,7 +32,6 @@ $this->plugin->url                      = plugin_dir_url( __FILE__ );
 */
 
 add_action('wp_enqueue_scripts', array($this,'bgimglazy_lazy_load_images_script'), 100);
-add_action('activated_plugin', array($this,'bgimglazy_activated_deshboard_settings'));
 add_filter( 'plugin_action_links_' . plugin_basename( __FILE__ ), array($this,'bgimglazy_deshboard_settings'));
 add_action('admin_enqueue_scripts', array($this,'bgimglazy_admin_page_script'));
 
