@@ -2,11 +2,12 @@
 Contributors: jahidcse
 Tags: lazy load, images lazy load, background image lazy load, elementor background image lazy load, elementor background, html class, h1 replace, a tag replace, insert code, div replace, id replace, tag replace, seo, wp developers
 Requires at least: 4.7
-Tested up to: 6.7
-Stable tag: 1.0.8
+Tested up to: 6.8
+Stable tag: 1.0.9
 Requires PHP: 5.3
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Donate link: https://wpassisthub.com/
 
 All kinds of images and background lazy loading solutions. Make your web pages fast on all devices.
 
@@ -48,6 +49,11 @@ Yes.
 1. LazyLoad Settings
 
 == Changelog ==
+
+= 1.0.9 =
+
+* Fixed: Deprecated issue Fixed
+* Added: Compatibility with WordPress 6.8
 
 = 1.0.8 =
 
