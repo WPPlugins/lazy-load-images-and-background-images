@@ -1,0 +1,7 @@
+html.bgimglazy-js .bgimglazy-bg:not(.bgimglazy-in),
+html.bgimglazy-js .bgimglazy-bg:not(.bgimglazy-in)::before,
+html.bgimglazy-js .bgimglazy-bg:not(.bgimglazy-in) > .elementor-widget-wrap,
+html.bgimglazy-js .bgimglazy-bg:not(.bgimglazy-in) > .elementor-motion-effects-container > .elementor-motion-effects-layer,
+html.bgimglazy-js .bgimglazy-bg:not(.bgimglazy-in) > .elementor-background-overlay {
+	background-image: none !important;
+}

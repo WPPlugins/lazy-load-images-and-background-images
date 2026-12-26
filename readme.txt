@@ -1,48 +1,63 @@
 === Lazy load images and background images ===
 Contributors: jahidcse
-Tags: lazy load, images lazy load, background image lazy load, elementor background image lazy load, elementor background, html class, h1 replace, a tag replace, insert code, div replace, id replace, tag replace, seo, wp developers
-Requires at least: 4.7
-Tested up to: 7.0
-Stable tag: 1.1.0
-Requires PHP: 5.3
+Tags: lazy load, background image, iframe lazy load, elementor, performance
+Requires at least: 6.2
+Tested up to: 7.2
+Stable tag: 1.2.0
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Donate link: https://wpassisthub.com/
 
-All kinds of images and background lazy loading solutions. Make your web pages fast on all devices.
+Lazy load images, CSS background images and iframes. Lightweight, no jQuery, works with Elementor and the block editor.
 
 == Description ==
 
-Lazy load images and background images plugin has built in automatic support for images and background lazy load. You can lazy load thumbnails, all images in a post content or in a widget text, avatars. No JavaScript library such as jQuery is used and the script weight is less than 7KB. Decreasing page load time by progressive loading of images and background images.
+Pages load faster when the browser fetches only what visitors can see. This plugin delays off-screen images, background images and iframes until visitors scroll near them.
 
-== AFFECT THESE ELEMENTS: ==
+WordPress already lazy loads many images. This plugin covers more of the page: images in templates and page builders, inline CSS backgrounds, and Elementor backgrounds.
 
-1. IMG Elements
-2. Background images
-3. Iframe (Upcoming)
+= What it lazy loads =
 
+* Images, with a loader you can replace with your own
+* Inline CSS background images, including Cover and Group blocks
+* Elementor section, column and container backgrounds
+* Iframes, such as embedded videos and maps
 
+= Built to stay out of the way =
+
+* The first images on a page load right away
+* The front-end script is small and does not use jQuery
+* Backgrounds still appear when JavaScript is off
+* No external requests
+
+= Control what is delayed =
+
+Add the class `skip-lazy` to an element to leave it alone. Add the class `bgimglazy-bg` to lazy load a background that is set in your own stylesheet.
 
 == Installation ==
 
-1. Install Lazy load images and background images by uploading the `background-and-image-lazy-load` directory to the `/wp-content/plugins/` directory.
-2. Activate Lazy load images and background images through the `Plugins` menu in WordPress.
-3. You can change this option any time you want by going to the `LazyLoad Settings` Admin Menu.
-
-
-== Notes ==
-Lazy load images and background images is the easy way to speed up your website.
-
+1. In your dashboard, go to Plugins > Add New and search for "Lazy load images and background images".
+2. Install and activate the plugin.
+3. Open LazyLoad Settings in the admin menu to choose what is lazy loaded.
 
 == Frequently Asked Questions ==
 
-= Can I use Lazy load images and background images for speed optimization? =
+= Does it work with Elementor backgrounds? =
 
-Yes.
+Yes. Classic image backgrounds on Elementor sections, columns and containers are lazy loaded.
 
-= Can I use Lazy load images and background images for elementor background ? =
+= Are backgrounds from my theme's stylesheet lazy loaded? =
 
-Yes.
+Not automatically. Add the class `bgimglazy-bg` to the element that has the background.
+
+= How do I exclude an image or a section? =
+
+Add the class `skip-lazy` to it.
+
+= I changed a setting but the page looks the same. Why? =
+
+Clear the cache of your caching plugin or host, then reload the page.
 
 == Screenshots ==
 
@@ -50,14 +65,23 @@ Yes.
 
 == Changelog ==
 
+= 1.2.0 =
+
+* Fixed: The settings page showed "The requested page does not exist" when another plugin using the same options framework was active
+* Added: Iframe lazy loading
+* Added: Compatibility with WordPress 7.2
+* Added: `skip-lazy` class to exclude an element and `bgimglazy-bg` class to include a stylesheet background
+* Improved: Off-screen files are now held back before the browser requests them
+* Improved: New settings page built on the WordPress Settings API; your saved settings are kept
+* Improved: The front-end script no longer needs jQuery
+* Fixed: Gradient and multiple background images could break
+* Fixed: Bulk and WP-CLI activation was interrupted by the settings redirect
+* Removed: The bundled options framework and its external Font Awesome files
+* Changed: Requires WordPress 6.2 and PHP 7.4
+
 = 1.1.0 =
 
 * Added: Compatibility with WordPress 7.0
-
-= 1.0.9 =
-
-* Fixed: Deprecated issue Fixed
-* Added: Compatibility with WordPress 6.8
 
 = 1.0.9 =
 
